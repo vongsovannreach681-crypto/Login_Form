@@ -1,0 +1,315 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    scroll-behavior: smooth;
+}
+body{
+   background: white;
+}
+body.dark{
+    background: radial-gradient(20% 50% , rgb(13, 0, 35));
+    color: white;
+}
+:root{
+    --primary-color: rgba(27, 6, 151, 0.855);
+    --second-color:rgb(255, 153, 0);
+    --primaryfont-font:poppins, sans-serif;
+}
+header{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    font-family: poppins, sans-serif;
+    background-color: rgba(255, 255, 255, 0.601);
+    box-shadow: 0px 0px 10px rgb(193, 193, 193);
+    padding: 10px;
+    width: 50%;
+    border-radius: 15px;
+    margin: auto;
+    margin-top: 20px;
+    position: fixed;
+    top: 00;
+    left: 0;
+    right: 0;
+    z-index: 10;
+}
+body.dark header{
+    background-color: #42424232;
+    color: white;
+}
+body.dark .logo a{
+    color: rgb(197, 197, 197);
+}
+.logo a{
+    font-size: 18px;
+    text-decoration: none;
+    color: var(--primary-color);
+    font-weight: 600;
+}
+.logo span{
+    color: rgb(255, 153, 0);
+}
+body.dark .nav a{
+    color:white;
+}
+body.dark .nav a:hover{
+    color: var(--second-color);
+    text-decoration: underline;
+    transition: 0.3s ease;
+}
+.nav a{
+    font-size: 18px;
+    text-decoration: none;
+    color: var(--primary-color);
+    font-weight: 500;
+    padding-left: 20px;
+    transition: 0.3s ease;
+}
+.nav a:hover{
+    color: var(--second-color);
+    text-decoration: underline;
+    transition: 0.3s ease;
+}
+.signout button {
+    margin-left: 10px; 
+}
+.signout .icon {
+    background-color: rgba(255, 255, 255, 0.771);
+    border:none;
+    box-shadow: 0px 0px 10px rgb(201, 201, 201);
+    padding: 5px;
+    border-radius: 5px;
+    color: var(--second-color);
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+body.dark header .icon i:hover{
+    color:var(--second-color) ;
+}
+body.dark .signout .icon{
+    background-color: #42424220;
+    color: white;
+    box-shadow: 0px 0px 10px rgba(201, 201, 201, 0);
+    border: 1px solid white;
+}
+body.dark .signout .icon:hover{
+    background-color: rgb(255, 255, 255);
+    color: var(--second-color);
+}
+.signout .icon:hover{
+    background-color: var(--primary-color);
+    color: aliceblue;
+    transition: 0.3s ease;
+}
+.signout .btnout{
+    font-family: var(--primaryfont-font) ;
+    background-color: rgba(255, 255, 255, 0.771);
+    border:none;
+    color:var(--primary-color) ;
+    font-weight: bold;
+    box-shadow: 0px 0px 10px rgb(201, 201, 201);
+    padding: 5px;
+    border-radius: 5px;
+    font-size: 13px;
+    transition: 0.3s ease;
+    font-weight: 400;
+    
+}
+body.dark .signout .btnout{
+    background-color: #42424220;
+    color: white;
+    box-shadow: 0px 0px 10px rgba(201, 201, 201, 0);
+    border: 1px solid white;
+}
+body.dark .signout .btnout:hover{
+    background-color: rgb(255, 255, 255);
+    color: var(--second-color);
+}
+.signout .btnout:hover{
+    background-color: var(--primary-color);
+    color: aliceblue;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.hero{
+    background-color: var(--primary-color);
+    padding: 100px;
+    text-align: center;
+    font-family: var(--primaryfont-font);
+    width: 80%;
+    border-radius: 5px;
+    margin: auto;
+    margin-top: 90px;
+}
+h1 span{
+    color: white;
+}
+.hero h1{
+    color: var(--second-color);
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+.hero p{
+    color: white;
+    margin-bottom: 20px;
+}
+.hero button{
+    background: none;
+    border: none;
+    color: white;
+    font-family: var(--primaryfont-font);
+    border: 2px solid white;
+    border-radius: 5px;
+    padding: 12px;
+    font-size: 18px;
+    transition: 0.3s ease-in-out;
+}
+.hero button:hover{
+    background-color: var(--second-color);
+    transform: translatey(-2px);
+    transition: 0.3s ease-in-out;
+    cursor: pointer;
+}
+.teacher{
+    width: 700px;
+    display: flex;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0);
+    font-family: var(--primaryfont-font);
+    box-shadow: 0px 0px 10px  rgb(132, 132, 132);
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+body.dark .text p{
+    color: rgb(176, 176, 176);
+}
+body.dark .text .icon i{
+    color: rgb(176, 176, 176);
+}
+.text{
+    margin-top: -20px;
+    margin-left: 15px;
+}
+.text h3{
+    color: #00A76D;
+    font-size: 25px;
+}
+.text p{
+    color: rgb(33, 33, 33);
+}
+.teacher img{
+    width: 200px;
+}
+.text .icon i{
+    color: rgb(33, 33, 33);
+    margin-top: 5px;
+}
+.school{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.txt h1{
+    font-family: var(--primaryfont-font);
+    margin-left: 190px;
+    margin-top: 20px;
+    color: var(--primary-color);
+    border-bottom: 4px solid var(--primary-color);
+    width: fit-content;
+    border-radius: 5px 0px 10px 10px;
+}
+.cardstudent{
+   width: 500px;
+   height: 230px;
+    display: flex;
+    align-items: center;  
+    background-color: rgba(255, 255, 255, 0);
+    font-family: var(--primaryfont-font);
+    box-shadow: 0px 0px 10px  rgba(132, 132, 132, 0.38);
+    padding-left: 10px;
+    padding-top: 5px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+.cardstudent img{
+    width: 180px;
+    height: 210px;
+    margin-right: 20px;
+    border-radius: 10px;
+}
+.con h3{
+    color: var(--primary-color);
+    font-size: 20px;
+    border-bottom: 2px solid var(--primary-color);
+    width: fit-content;
+    margin-bottom: 10px;
+}
+.student{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 20px;
+}
+body.dark .con h3{
+     color: var(--second-color);
+    border-bottom: 2px solid var(--second-color);
+}
+body.dark .txt h1{
+    color: rgb(211, 211, 211);
+    border-bottom: 4px solid rgb(211, 211, 211);
+}
+body.dark footer{
+    border: 1px solid white;
+}
+footer b{
+    font-size: 18px;
+    color: var(--primary-color);
+}
+body.dark footer a{
+    color: rgb(214, 213, 213);
+}
+body.dark footer p{
+    color: rgb(214, 213, 213);
+}
+body.dark footer b{
+    color: var(--second-color);
+}
+footer a{
+    text-decoration: none;
+    color: #424242 ; 
+    font-weight: 500;
+}
+footer{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    background-color: rgba(255, 255, 255, 0);
+    font-family: var(--primaryfont-font);
+    margin-top: 50px;
+    padding: 30px;
+    border: 1px solid gray;
+}
+footer a:hover{
+    text-decoration: underline;
+    color: var(--second-color);
+}
+footer p{
+    color: #424242;
+}
+.logoname a{
+    font-size: 25px;
+    text-decoration: none;
+    color: var(--primary-color);
+    font-weight: 600;
+}
+.logoname span{
+    color: rgb(255, 153, 0);
+}
